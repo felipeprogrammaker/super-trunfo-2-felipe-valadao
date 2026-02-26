@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Trunfo 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Super Trunfo 2</h1>
+
+    <div id="player-card" class="card">
+        <h2>Seu Card</h2>
+        <p id="player-name"></p>
+        <p>Força: <span id="player-strength"></span></p>
+        <p>Velocidade: <span id="player-speed"></span></p>
+        <p>Inteligência: <span id="player-intelligence"></span></p>
+        <p>Escolha o atributo:</p>
+        <select id="attribute-select">
+            <option value="strength">Força</option>
+            <option value="speed">Velocidade</option>
+            <option value="intelligence">Inteligência</option>
+        </select>
+    </div>
+
+    <div id="computer-card" class="card">
+        <h2>Computador</h2>
+        <p id="computer-name"></p>
+        <p>Força: <span id="computer-strength"></span></p>
+        <p>Velocidade: <span id="computer-speed"></span></p>
+        <p>Inteligência: <span id="computer-intelligence"></span></p>
+    </div>
+
+    <button id="play-btn">Sortear Cards</button>
+    <p id="result"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
